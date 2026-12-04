@@ -19,126 +19,12 @@ export class MetanthropesActor extends Actor {
 				"prototypeToken.texture.src": createData.img, //? Set token image to actor image
 			});
 		else if (data.prototypeToken) createData.prototypeToken = data.prototypeToken;
-		//* Set custom default tokens portraits
 		if (!createData.prototypeToken.flags) createData.prototypeToken.flags = {};
-		switch (data.type) {
-			case "Protagonist":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					metanthropes.utils.metaLog(
-						3,
-						"MetanthropesActor",
-						"_preCreate",
-						"Creating Protagonist Token from data",
-						data,
-					);
-					createData.img = "systems/metanthropes/assets/artwork/classifications/hammer.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/hammer.webp";
-				}
-				break;
-			case "Metanthrope":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/utilitarian.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/utilitarian.webp";
-				}
-				break;
-			case "Human":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/aegis.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/aegis.webp";
-				}
-				break;
-			case "Artificial":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/animator.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/animator.webp";
-				}
-				break;
-			case "Animal":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/kineticist.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/kineticist.webp";
-				}
-				break;
-			case "Animated-Plant":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/clairvoyant.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/clairvoyant.webp";
-				}
-				break;
-			case "Animated-Cadaver":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/cosmonaut.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/cosmonaut.webp";
-				}
-				break;
-			case "Extraterrestrial":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/arbiter.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/arbiter.webp";
-				}
-				break;
-			case "Extradimensional":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/pink.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/pink.webp";
-				}
-				break;
-			case "MetaTherion":
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/manipulator.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/manipulator.webp";
-				}
-				break;
-			default:
-				if (
-					!data.flags?.metanthropes?.duplicateSelf &&
-					(createData.img === "icons/svg/mystery-man.svg" || !data.img)
-				) {
-					createData.img = "systems/metanthropes/assets/artwork/classifications/pink.webp";
-					createData.prototypeToken.texture.src =
-						"systems/metanthropes/assets/artwork/classifications/pink.webp";
-				}
-				break;
+		//* Set custom default tokens portraits
+		if (!data.flags?.metanthropes?.duplicateSelf && (createData.img === "icons/svg/mystery-man.svg" || !data.img)) {
+			createData.img = "systems/metanthropes/assets/artwork/actors/portraits/metanthrope/metanthrope-01.webp";
+			createData.prototypeToken.texture.src =
+				"systems/metanthropes/assets/artwork/actors/tokens/metanthrope/metanthrope-01.webp";
 		}
 		//* We control Unique (linked/unlined) from here
 		//! need to revise with Actor v3 changes
@@ -418,7 +304,7 @@ export class MetanthropesActor extends Actor {
 		await this.update({ ...updateData });
 		metanthropes.utils.metaLog(3, "Actor.applyDestinyChange", this.name, "Destiny changed by:", destiny);
 	}
-	
+
 	//* Getters
 	get hasCharacteristics() {
 		return Boolean(this.system.Characteristics);
