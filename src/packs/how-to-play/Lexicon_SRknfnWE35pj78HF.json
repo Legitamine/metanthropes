@@ -1,0 +1,261 @@
+{
+  "folder": null,
+  "name": "Lexicon",
+  "_id": "SRknfnWE35pj78HF",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Game",
+      "type": "text",
+      "_id": "UkeSZZglHG1cc98y",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Protagonist</h1><p>A Character controlled by a Player. Protagonists in-game are Metanthropes which the story revolves around them.</p><p></p><h1>Player</h1><p>A person playing Metanthropes.</p><p></p><h1>Narrator</h1><p>A person in the Group who narrates the story.</p><p></p><h1>Group</h1><p>The Narrator and the Players together.</p><p></p><h1>NPC</h1><p>A non-Player character controlled by the Narrator.</p><p></p><h1>Antagonist</h1><p>An NPC directly opposing the Protagonists’ agendas and goals.</p><p></p><h1>Coalition</h1><p>The in-game term for the team of Protagonists.</p><p></p><h1>Character</h1><p>Any in-game character, Protagonist or NPC.</p><p></p><h1>Scene</h1><p>A distinct part of the narrative, defined by a location, objective, or event.</p><p></p><h1>Session</h1><p>The story told within the limitations of one gathering of the Group.</p><p></p><h1>Act</h1><p>A collection of Sessions, often defined by a specific mission, event, or theme.</p><p></p><h1>Saga</h1><p>A single continuous storyline played over multiple Sessions and Acts.</p><p></p><h1>Metapower</h1><p>The metaphysical abilities possessed by Metanthropes and other Metapowered entities.</p><p></p><h1>Classification</h1><p>The 10 Classifications which the Metapowers are categorized to.</p><p></p><h2>Aegis</h2><p>Metapowers which offer defensive capabilities against harm or injury.</p><p></p><h2>Animator</h2><p>Metapowers which grant life to the inanimate or offer extraordinary crafting abilities.</p><p></p><h2>Arbiter</h2><p>Metapowers which offer abilities to bend to the laws of reality or influence other Metapowers.</p><p></p><h2>Clairvoyant</h2><p>Metapowers which provide extrasensory perceptions, or extraordinary insight.</p><p></p><h2>Controller</h2><p>Metapowers which control the surroundings, the environment and those within it.</p><p></p><h2>Cosmonaut</h2><p>Metapowers which enable travel and transport over great distances and Dimensions.</p><p></p><h2>Hammer</h2><p>Metapowers which grant unparallel physical prowess and the ability to alter the physical form.</p><p></p><h2>Kineticist</h2><p>Metapowers which offer influence over the elements of nature and cosmic forces alike.</p><p></p><h2>Manipulator</h2><p>Metapowers which grant the ability to manipulate the thoughts, emotions, and actions of others.</p><p></p><h2>Utilitarian</h2><p>Metapowers which provide versatile and well-rounded capabilities and skills.</p><p></p><h1>Combo</h1><p>A combination of two or more Metapowers to provide a new passive ability or activated technique.</p><p></p><h1>Omnipowered</h1><p>Metapowered abilities above the 5th level.</p><p></p><h1>Possession</h1><p>All sorts of items from armors, drugs, gadgets, and materials to weapons, and vehicles.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.UkeSZZglHG1cc98y"
+    },
+    {
+      "sort": 200000,
+      "name": "System",
+      "type": "text",
+      "_id": "SBwDPIfkA5YmB8XP",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>D100 roll</h1><p>When attempting a d100 roll, you are successful when you have rolled the number of your Stat used and below.</p><p></p><h1>Random roll</h1><p>A d100 roll to determine a random outcome. Random rolls do not award Destiny on Critical rolls. Random rolls are not subjected to Bonuses or Penalties, or any other modifications to the roll.</p><p></p><h1>Characteristic</h1><p>Body, Mind, and Soul. They determine the base of the Stat rolls.</p><p></p><h1>Stat</h1><p>All rolls in this game are Stat rolls. There are nine different Stats. Three Stats of the Characteristic: Body (Endurance, Power, Reflexes), three Stats of the Characteristic: Mind (Creativity, Manipulation, Perception), and three Stats of the Characteristic: Soul (Awareness, Consciousness, and Willpower).</p><p></p><h1>Level of Success</h1><p>For every 10% the roll outcome is below the Stat used, a Level of Success is accumulated.</p><p></p><h1>Level of Failure</h1><p>For every 10% the roll outcome is above the Stat used, a Level of Failure is accumulated.</p><p></p><h1>D10 roll</h1><p>Rolls to determine other numerical outcomes, such as the Duration of an activated effect, the total Damage inflicted by a source and others.</p><p></p><h1>Splash 10 effect</h1><p>When a roll of 10 in a d10 roll occurs, the 10 counts towards the outcome of the roll; the die is then re-rolled, and the new outcome is added to the total.</p><p></p><h2>Bonus</h2><p>A Bonus is applied on a favored roll. They apply to a singular roll. In case of multiple only the highest Bonus in value is applied.</p><p></p><h1>Penalty</h1><p>A Penalty is applied on a disfavored roll. They apply to a singular roll. In case of multiple only the lowest Penalty in value is applied.</p><p></p><h1>Reduction</h1><p>A self-opposed decrease to my chance of success, due to Multi-Action, lack of Skill, or attempt at Aiming. Reductions stack with Penalties.</p><p></p><h1>Destiny</h1><p>A resource which Players can spend to reroll any roll with an undesirable outcome, activate powerful Metapowered effects, and even save their Protagonists from dying. Destiny is rewarded at the end of each Scene by roleplaying your Protagonists Arc and Regression.</p><p></p><h1>Critical rolls</h1><p>A roll of a 001 is a Critical Success, and a roll of 100 is a Critical Failure. Each Critical roll is awarded with one Destiny and cannot be re-rolled. Critical Success ignores all Penalties, and Reductions while a Critical Failure ignores all Bonuses and automatically accumulates 10 Levels of Success or 10 Levels of Failure respectively.</p><p></p><h1>VS roll</h1><p>The outcome of contested attempt between two opposing parties. If both parties were successful, each accumulated Levels of Success by the defending Character removes one accumulated Level of Success from the initiator of the VS roll total accumulated.</p><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.SBwDPIfkA5YmB8XP"
+    },
+    {
+      "sort": 300000,
+      "name": "Action Scenes",
+      "type": "text",
+      "_id": "QKHuGAS5UyFOMijv",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Action Scene</h1><p>A Turn-based part of a greater Scene, where opposing parties have contradicting or opposing desires.</p><p></p><h1>Initiative</h1><p>An Initiative determines the order of play for all Characters involved in an Action Scene.</p><p></p><h1>Turn</h1><p>A Turn begins whenever it is a Character’s time to play during an Action Scene.</p><p>Round: When all Characters involved in the Action Scene complete their Turn, a Round is complete.</p><p></p><h1>Cycle</h1><p>A Cycle consists of two consecutive Rounds within an Action Scene. At the beginning of each new Cycle, a new Initiative roll is made.</p><p></p><h1>Ambush</h1><p>During an Ambush Round, only the initiators and those who are aware of the ambush may roll Reflexes for Initiative. The rest of the Characters cannot participate in that Round, but they are still able to use their Reaction.</p><p></p><h1>Area Effect</h1><p>What is the Range of the Area Effect if any, that is included in the effect. Area Effects use the same Areas with Range, although they refer to the size and scope of the Area Effect instead. The Area Effects can have types which are Line, Burst, Aura, Hemisphere, and Sphere.</p><p></p><h1>Actions</h1><p>Roll made during my Turn. Each Turn my available Action slots are Main Action, Extra Action, Reaction.</p><p></p><h1>Multi-Action</h1><p>Multiple Main Actions, each made with a – 10% Reduction, for each number of total Multi-Actions attempted.</p><p></p><h1>Focused Action</h1><p>Forgo all other Actions and Movement and focus on doing only one thing.</p><p></p><h1>Additional Movement</h1><p>A Character can forgo their Main Action slot to gain another Movement. A Character cannot perform an Additional Movement as part of a Multi-Action.</p><p></p><h1>Wait</h1><p>Forgo playing your Turn now and play later during the Initiative.</p><p></p><h1>Free roll</h1><p>A type of roll that the Narrator deemed unfit to take any Action slot during a Round.</p><p></p><h1>Activation</h1><p>Which part of my Turn (which Action Slot) does it take to Activate a Metapower, Possession, Combo, or any other ability.</p><p></p><h1>Target</h1><p>How many Targets, and which type are affected by this Metapower, Possession, Combo, or ability. Targets include both numerical values in the form of how many dice are rolled to determine how many targets are affected, which type of targets can only be targeted by this effect (such as Metanthropes, Humans, or Objects etc.), and a requirement of in which way the target needs to perceivable or detectable by the Character targeting (such as the target being Visible, Tangible, Detectable, etc.)</p><p></p><h1>Duration</h1><p>How long does this Metapower, Possession, Combo, or ability lasts. Some effects could have an Instantaneous Duration, meaning that they have an instant effect that does not linger in any way in-game. Other effects could have the Permanent Duration, in which case they are activated all the time.</p><p></p><h1>Range</h1><p>How far can you apply the Metapower's effect. Range is categorized in sixteen different Areas, from a Hexagon [Area 1] to the entire Planet [Area 16].</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.QKHuGAS5UyFOMijv"
+    },
+    {
+      "sort": 400000,
+      "name": "Movement",
+      "type": "text",
+      "_id": "oyW958mc6UYgXF5a",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Movement</h1><p>The series of movements a Character (or a Vehicle) is going to perform during a Turn. Movement is spent by moving around the area, using items and by interacting with the environment. A Character’s Movement is equal to the (Speed Modifier) * (Weight Modifier) * (Size Modifier).</p><p></p><h1>Speed</h1><p>Speed represents how fast a Character (or a Vehicle) can move in the Grid.</p><p></p><h1>Weight</h1><p>Weight represents how heavy or light a Character (or an Object) is. Weight applies a Bonus or Penalty to Grapple attempts.</p><p></p><h1>Size</h1><p>Size represents how much space a Character (or an Object) can occupy in an area. Size influences the Strike’s reach, Damage, the total Life of a Character, and Bonuses or Penalties in attempts to locate or attack a target.</p><p></p><h1>Sprint</h1><p>Sprint allows a Character to move with five times their total Movement (Movement *5). Sprint can be executed only in a straight line, without any turns.</p><p></p><h1>Getting up</h1><p>In case a Character has received the Condition: Knocked Down, or begins their Turn prone, down on the ground, then that Character may spend 5 of their total Movement to get back up.</p><p></p><h1>Grid</h1><p>The Grid is the visual representation of an Action Scene as seen from a top-down view.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.oyW958mc6UYgXF5a"
+    },
+    {
+      "sort": 500000,
+      "name": "Combat",
+      "type": "text",
+      "_id": "s5fhpS0EKpKX1Isn",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Life</h1><p>Life represents a Character’s overall health, vitality, and will to live. Injuries of any kind reduce the Life total. Whenever a Character reaches 0 or less Life, that Character dies. Possessions and objects have Durability instead of life.</p><p></p><h1>Healing</h1><p>Healing increases a Character’s current Life. Possessions and objects become Repaired instead of Healing.</p><p></p><h1>Damage</h1><p>Character Life and Object Durability are reduced by Damage. Damage is calculated by a total number of d10 dice rolled, plus any base number of Damage. Each Energy Type has its own Damage type. Damage is reduced by Resistance.</p><p></p><h1>Energy Type</h1><p>There are four Energy Types: Cosmic, Elemental, Material, and Psychic.</p><p></p><h1>Buffs</h1><p>Buffs are positive effects received from Metapowers, Combos or Possessions. Buffs range from level 1 to level 5. Multiple Buffs of the same name do not stack with each other, only the one with the highest numerical value (level) is considered, and the rest are ignored. Buffs which have no numerical value but rather are followed by a specific subcategory can stack with each other, even if they have the same name.</p><p></p><h2>Hardened</h2><p>Increases the Characteristic: Body by + 5% per level.</p><p></p><h2>Fortified</h2><p>Increases the Stat: Endurance by + 5% per level.</p><p></p><h2>Empowered</h2><p>Increases the Stat: Power by + 5% per level.</p><p></p><h2>Hastened</h2><p>Increases the Stat: Reflexes by + 5% per level.</p><p></p><h2>Sharpened</h2><p>Increases the Characteristic: Mind by + 5% per level.</p><p></p><h2>Inspired</h2><p>Increases the Stat: Creativity by + 5% per level.</p><p></p><h2>Articulated</h2><p>Increases the Stat: Manipulation by + 5% per level.</p><p></p><h2>Alerted</h2><p>Increases the Stat: Perception by + 5% per level.</p><p></p><h2>Enlightened</h2><p>Increases the Characteristic: Soul by + 5% per level.</p><p></p><h2>Focused</h2><p>Increases the Stat: Awareness by + 5% per level.</p><p></p><h2>Awakened</h2><p>Increases the Stat: Consciousness by + 5% per level.</p><p></p><h2>Determined</h2><p>Increases the Stat: Willpower by + 5% per level.</p><p></p><h2>Additional Action</h2><p>Adds an additional Action slot type.</p><p></p><h2>Cover</h2><p>Cover offers a Character a chance for incoming attacks to hit the Cover (ignoring all Damage and Conditions) instead of the Character. Each Energy Type has its own Cover. Rolling for Cover is a Random roll. The roll for Cover comes first, before the attempted targeted effect's roll.</p><p></p><h2>Detection</h2><p>Detections allow a Character to perceive or become aware of something or someone others cannot.</p><p></p><h2>Movement Enhance</h2><p>Movement enhancing Buffs offer better Movement through increasing the Speed, increasing the Size, or decreasing the Weight. In addition, Environment Buffs may offer Movement Options, such as the ability to fly.</p><p></p><h2>Immunity</h2><p>Immunity ignore the side effects of Conditions, Damage, or specific effects.</p><p></p><h2>Resistance</h2><p>Resistance to an Energy Type is a static number that reduces the total amount of Damage dealt.</p><p></p><h2>Shift</h2><p>Shifts are Buffs which alter the physiology, biomass, shape, and form of the one who activates them. This type of Buff does not allow multiple such alterations in one’s body to function simultaneously. Multiple Shifts activated at the same target do not stack, and only the one with the highest numerical value is considered. In case of two Shifts of the same level are active at the same target, the target chooses which one to apply.</p><p></p><h1>Conditions</h1><p>Conditions are negative effects received from injuries and trauma, physical or otherwise, inflicted by Metapowers, Combos, Possessions, or any type of Attacks. Conditions range from level 1 to level 5. Multiple Conditions of the same name do not stack with each other, only the one with the highest numerical value (level) is considered, and the rest are ignored. Conditions which have no numerical value but rather are followed by a specific subcategory can stack with each other, even if they have the same name.</p><p></p><h2>Burned</h2><p>Decreases the Characteristic: Body by - 5% per level.</p><p></p><h2>Bone Injury</h2><p>Decreases the Stat: Endurance by - 5% per level.</p><p></p><h2>Muscle Injury</h2><p>Decreases the Stat: Power by - 5% per level.</p><p></p><h2>Skin Injury</h2><p>Decreases the Stat: Reflexes by - 5% per level.</p><p></p><h2>Disconnected</h2><p>Decreases the Characteristic: Mind by - 5% per level.</p><p></p><h2>Wobbly</h2><p>Decreases the Stat: Creativity by - 5% per level. In addition, reduces total Movement by - 1 per level.</p><p></p><h2>Confused</h2><p>Decreases the Stat: Manipulation by - 5% per level.</p><p></p><h2>Disoriented</h2><p>Decreases the Stat: Perception by - 5% per level.</p><p></p><h2>Tormented</h2><p>Decreases the Characteristic: Soul by - 5% per level.</p><p></p><h2>Bewildered</h2><p>Decreases the Stat: Awareness by - 5% per level.</p><p></p><h2>Demented</h2><p>Decreases the Stat: Consciousness by - 5%+ 5% per level.</p><p></p><h2>Terrorized</h2><p>Decreases the Stat: Willpower by - 5% per level.</p><p></p><h2>Asphyxiation</h2><p>A Character who cannot breathe oxygen is asphyxiating. At the end of each Round, each asphyxiating Character must make an Endurance roll (Free Roll), and failure applies further Conditions, and Damage, depending on the level of Asphyxiation.</p><p></p><h2>Bleeding</h2><p>At the end of each Round, a Character who has the Condition: Bleeding loses 1 Life per level of the Bleeding Condition.</p><p></p><h2>Diseased</h2><p>A Character who has the Condition: Diseased receives a – 10% Penalty, per level of the Diseased Condition to all rolls attempted.</p><p></p><h2>Maimed</h2><p>A Character who receives the Condition: Maimed, depending on the level, and the location of the Condition, receives further Conditions and Penalties. A Character can be a victim of multiple different Maimed Conditions of any level, at each location of their body. The Condition: Maimed applies permanent scars, disfigurements, or mutilations.</p><p></p><h2>Fatigue</h2><p>A Character who receives the Condition: Fatigue loses access to Actions and/or Movement depending on the level of the Condition.</p><p></p><h2>Hunger</h2><p>Hunger applies a Character a chance for any attempted Actions to fail. Rolling for Hunger is a Random roll. The roll for Hunger comes first, before the attempted roll. Hunger rolls do not apply to Initiative rolls, nor to any Random rolls, such as rolling for Cover. Hunger ranges from a 10% chance to a 90% chance.</p><p></p><h2>Pain</h2><p>A Character who receives the Condition: Pain subtracts a Level of Success per level of the Condition: Pain from all their successful rolls.</p><p></p><h2>Sense Lost</h2><p>A Character who receives the Condition: Sense Lost cannot attempt any roll which has a prerequisite target of the sense they lost. A Character can have multiple Conditions: Sense Lost at the same time, one for each of the senses.</p><p></p><h2>Amnesia</h2><p>A Character with the Condition: Amnesia loses access to their memories of the past hours to years, depending on the level of the Condition.</p><p></p><h2>Probed</h2><p>A Character with the Condition: Probed is a victim of someone attempting to read their thoughts, track their location, or receive any information about them against their will.</p><p></p><h2>Infiltrated</h2><p>A Character with the Condition: Infiltrated is a victim of someone attempting to influence their emotion, thoughts, or gain control over their actions and movement.</p><p></p><h2>Unconscious</h2><p>A Character with the Condition: Unconscious is losing their consciousness and is passing out. At the end of each Round, each unconscious Character attempting to wake up, must make an Endurance roll (Free Roll) and if successful, they wake up. A Character who is sleeping or has passed out, cannot attempt any Actions or Movement, and neither is aware of their surroundings.</p><p></p><h1>Attacks</h1><p>Attacks are categorized into Strikes, and attacks with Melee, Projectile, or Firearm Weapons.</p><p></p><h1>Aiming</h1><p>Aiming refers to attacks or effects which are targeting a particular location on a body or an object. Each location has its own roll Reduction. An aimed attack must be declared as such before the roll is made.</p><p></p><h1>Strike</h1><p>Strike represents a Character’s physical attack made with bare hands, legs, knees, elbows, headbutts or via a Melee Weapon. The Strike’s unarmed Damage is of the Material Energy Type, and it deals 1d10 + the Character’s Power Score. A Strike requires spending the Main Action slot and is attempted with a Power roll. Since the Strike requires spending the slot of the Main Action, it can be turned into a Multi-Action. Strikes turned Multi-Action in-game translates to a choreography of attacks. A Strike turned into Multi-Action has the Damage of each successfully delivered Strike reduced by the amount of the Multi-Action’s Reduction. In addition to the Strike’s Damage, according to the accumulated Levels of Success, successful Strikes also apply Conditions of the Body to their target.</p><p></p><h1>Reach</h1><p>is the Range limit of a Strike, and, in most cases, the Reach of any human-sized Character (Size 10) is any adjacent or same Hexagon [Area 1] (within an area of two meters, or 6.5 feet close). Expanded Reach can be attained by long melee weapons such as spears, and by a Size increase.</p><p></p><h1>Evade</h1><p>Evade is the answer all Characters have against Strikes of any kind. Evade costs spending the Reaction slot and attempting a Reflexes roll. One Evade Reaction may offer protection against multiple assailants. In case the evading Character is successful with their Evade attempt, then one Level of Success is removed from each of every attacker Strikes against the evading Character attempted this Round. For every additional Level of Success is accumulated by the evading Character, an additional Level of Success is removed from all the attackers' Strikes against the evading Character attempted this Round.</p><p></p><h1>Grapple</h1><p>Grapple attempts are Strikes which if successful, have the result of the target receiving the Condition: Immobilized. At the beginning of each of the Turns of a Character being grappled, that Character may now spend their Extra Action slot to attempt to escape the grapple by rolling Power or Reflexes VS the Power roll of the initiator.</p><p></p><h1>Specific Strikes</h1><p>Other specific Strikes beside Grapple include disarming, tripping, feinting, pushing and more. In addition, Specific Strikes include complex grappling techniques such as body locks and other similar techniques. A Character without the appropriate level of the Perk: Athletics, will receive a -10% Penalty per level of the Athletics level required.</p><p></p><h1>Weapons</h1><p>Weapons are categorized as Melee Weapons, Projectile, Firearm and Explosives. They require the Perk: Weapons to be used without any Penalties. Using Melee Weapons is considered a Strike and it can be subjected to Evade. The Melee Weapon Strike Damage equal to (the Weapon base + dice Damage) + the Character's Power score. Weapons do Damage of the Material Energy Type and roll in the Bladed or Blunt Condition table. Projectile Weapons do Damage equal to (the Weapon base + dice Damage) + half the Character’s Power score, and Firearm and Explosives do only (Weapon base + dice Damage). Firearm and Projectiles Weapons when used in close range receive a Bonus.</p><p></p><h1>Falling</h1><p>The Damage is of the Material Energy Type and is equal to 1d10 + 10 Material Damage for each 2 Hexagons the target falls. In addition, the target receives Conditions based on the Strike Condition table: for each 10 total Damage being equal to one level of Success on that table. A Character may spend their Reaction and attempt a Reflexes roll to reduce that Damage.</p><p></p><h1>Crush (&amp; Collision)</h1><p>The Damage is of the Material Energy Type, and the exact amount is calculated according to their Weight, as seen at that table, and further receive Conditions, and may spend their Reaction to mitigate the effect, much like Falling. Collision adds an additional multiplier to the Crush Damage in case the falling target had a Speed of more than 10, based on that table.</p><p></p><h1>Death</h1><p>Whenever a Character’s Life reaches 0 or below, that Character dies. Objects having their Durability reduced to 0 or below are destroyed. When a Character dies, all active effects, and active Durations of Metapowers have activated, or were activated to them, end. In case a Protagonist dies, the Player owning the Protagonist can choose to spend an amount of Destiny equal to the number of Sessions played, to save them from dying. Doing so will return the Protagonist to 1 Life instead of dying. In case a Player who's Protagonist died during a Saga, that Player may choose to keep all the remaining Destiny that Protagonist had, and transfer them to their next Protagonist. Furthermore, a Player who's Protagonist died during a Saga, retains all total Experience accumulated from that Protagonist and transfers them to their new Protagonist.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.s5fhpS0EKpKX1Isn"
+    },
+    {
+      "sort": 600000,
+      "name": "Protagonists",
+      "type": "text",
+      "_id": "kgLUYxsCuwn8InH6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Background</h1><p>A Character's Background is who or what that Character used to be prior to becoming a Metanthrope.</p><p></p><h1>Metamorphosis</h1><p>A Metamorphosis is how, when, why, and under which circumstances a Character cross over the threshold from one state of being to another, from a human to a Metanthrope.</p><p></p><h1>Arc</h1><p>Arc represents a Metanthrope’s general concept, behavioral patterns, goals, daily agenda, and core beliefs. Successfully roleplaying your Protagonist's Arc in each Scene will earn you Destiny, based on in-game circumstances and your level of engagement.</p><p></p><h1>Regression</h1><p>Regression is a fundamental aspect of a Metanthrope's existence, representing their connection to their human origins. It encompasses the reversion to human behaviors, quirks, and attachments that persist despite their ascension. Successfully roleplaying your Protagonist's Regression in each Scene will earn you Destiny, based on in-game circumstances and your level of engagement.</p><p></p><h1>Perk</h1><p>Perks represent a Character’s background training, professions, developed talents and practices. Perks give access to specific techniques, information, fields of study, and technical know-how in order to use certain Possessions. Perks are categorized into Knowledge and Skills. Knowledge refers to abilities developed through studying theories, learning thesis and theorems, and performing simulations and experiments. Skills refer to abilities that develop through practical appliance, repetition and practicing them in the field. They range from level 1 to level 5.</p><p></p><h1>Experience</h1><p>Experience is a game currency that is given to Players by the Narrator at the end of a Session up to the beginning of each new Session. The categories on which upon awarding Experience are based are the following: Roleplay, Acting, Goals, Adversity, Discovery, Influence. Experience can be spent unlocking new Metapowers and Perks, progressing them to higher levels, and advancing Characteristics or Stats. The cost of progressing a Characteristic is equal to: The Characteristic’s base score * 10. Each progression increases the Characteristic by + 5%. A Character can progress to the same Characteristic up to five times total. Stats progression functions the same way, but the multiplier is *3. The cost for unlocking new Perks and progressing Perks is 100. Progressing Perks once the story has begun requires in-game training time. Progressing Metapowers has fixed numbers, as seen on the appropriate tables, modulated on the Character’s Prime Metapower’s Classification and Energy Type.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "fP1RGLIzuUEpQFKx": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "metanthropes",
+        "systemVersion": "0.14.250",
+        "createdTime": 1796390166661,
+        "modifiedTime": 1796390166661,
+        "lastModifiedBy": "twKi3FnOeOceszse",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!SRknfnWE35pj78HF.kgLUYxsCuwn8InH6"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2,
+    "fP1RGLIzuUEpQFKx": 3,
+    "twKi3FnOeOceszse": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "metanthropes",
+    "systemVersion": "0.14.250",
+    "createdTime": 1796390166661,
+    "modifiedTime": 1796390166661,
+    "lastModifiedBy": "twKi3FnOeOceszse",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!journal!SRknfnWE35pj78HF"
+}

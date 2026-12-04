@@ -82,7 +82,7 @@
 	color: var(--metanthropes-color-text);
 }
 
-//? match FVTT default chat messages
+//* match FVTT default chat messages
 .welcome-message {
 	font-size: var(--font-size-12);
 }
@@ -102,4 +102,8 @@
 
 .chat-message .table-draw .table-results .table-result {
 	flex-direction: column;
+}
+
+.chat-message .table-draw .table-description {
+	color: var(--metanthropes-color-text)
 }
