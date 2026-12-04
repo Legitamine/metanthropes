@@ -8,9 +8,10 @@ These are the latest changes for the Metanthropes™ System & Premium Modules fo
 
 ---
 
-## Early Access v0.14.250 [2026-12-03]
+## Early Access v0.14.250 [2026-12-04]
 
 ### Added:
+
 - Added support for Foundry VTT V14 Stable 13 (build 371). Updating to the latest version is highly recommended.
 - Added a new Metanthrope Portrait and corresponding top-down Token for new Characters.
 - Added a new Journal (Lexicon) as part of the How-To-Play guides. This Journal contains Lore topics for quick reference.
@@ -39,9 +40,12 @@ These are the latest changes for the Metanthropes™ System & Premium Modules fo
 - [Aether] Added new Possessions.
 
 ### Changed:
+
 - Registration of settings for all Modules are now applied via a synchronous call from the System during initialization. This ensures our settings are registered at the proper time during the World initialization.
+- All New Actors now will be created with the new Metanthrope token as default.
 
 ### Fixed:
+
 - Fixed the text visibility in the Chat message, when drawing a result from a rolltable.
 - Fixed an issue with the packaging of Compendiums.
 - Fixed minor UI color elements.
