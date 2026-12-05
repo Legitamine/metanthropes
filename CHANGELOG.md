@@ -6,6 +6,56 @@ These are the latest changes for the Metanthropes™ System & Premium Modules fo
 
 # Early Access Releases
 
+---
+
+## Early Access v0.14.250 [2026-12-04]
+
+### Added:
+
+- Added support for Foundry VTT V14 Stable 13 (build 371). Updating to the latest version is highly recommended.
+- Added a new Metanthrope Portrait and corresponding top-down Token for new Characters.
+- Added a new Journal (Lexicon) as part of the How-To-Play guides. This Journal contains Lore topics for quick reference.
+- [Introductory] Added Door Sound effects.
+- [Introductory] Added new Civilian Actors in the Opera as part of the audience.
+- [Introductory] Added new Environmental Sound Effects that are active at the appropriate Scene (triggered via the Scene Macros).
+- [Core] Added 3 new Rollable Tables for the Narrator. Random Rumors, Story Hooks and Coalition formation.
+- [Homebrew] Added 2 new Legendary Protagonist Portrait & Top-down Tokens.
+- [Nether] Added 3 new Rollable Tables. Chapterhouse & Dimension Random Encounter.
+- [Nether] Added a new Lexicon and a new Content Journals.
+- [Nether] Added new Tokens for NPCs.
+- [Nether] Added a new Actor for the Conductor.
+- [Nether] Added animated Doors with respective Sound Effects.
+- [Nether] Added Journal Notes for each of the Library Shelves & the Inventions Room on the Alexandrian Chapterhouse Scene.
+- [Nether] Added new Possessions.
+- [Astral] Added 2 new Rollable Tables. Neu Agra & Dimension Random Encounter.
+- [Astral] Added a new Lexicon and a new Content Journals.
+- [Astral] Added new Tokens for NPCs.
+- [Astral] Added a new Actor for the Conductor.
+- [Astral] Added animated Doors with respective Sound Effects.
+- [Astral] Added new Possessions.
+- [Aether] Added 2 new Rollable Tables. Hiveworld & Dimension Random Encounter.
+- [Aether] Added a new Lexicon and a new Content Journals.
+- [Aether] Added new Tokens for NPCs.
+- [Aether] Added a new Actor for the Conductor.
+- [Aether] Added new Possessions.
+
+### Changed:
+
+- Registration of settings for all Modules are now applied via a synchronous call from the System during initialization. This ensures our settings are registered at the proper time during the World initialization.
+- All New Actors now will be created with the new Metanthrope token as default.
+
+### Fixed:
+
+- Fixed the text visibility in the Chat message, when drawing a result from a rolltable.
+- Fixed an issue with the packaging of Compendiums.
+- Fixed minor UI color elements.
+- Fixed an issued that prevented the Installation Guide from showing up after first World load, when you enable a Premium Module.
+- [Nether] Fixed the lighting for the Orichalcum Generator.
+- [Nether] Added the missing Nether portal at the map entrance.
+- [Nether] Fixed some invisible wall positions in Archaic Desert to fix the visibility range when climbing on top of some small hills.
+
+---
+
 ## Early Access v0.14.235 [2026-08-31]
 
 ### Added:
@@ -14,8 +64,6 @@ These are the latest changes for the Metanthropes™ System & Premium Modules fo
 - Added a new Feedback Form, available under the Game Settings sidebar menu. We love to hear your feedback and help us shape the game, now it's even easier to submit your thoughts to us!
 
 ---
-
-# Early Access Releases
 
 ## Early Access v0.14.230 [2026-07-22]
 

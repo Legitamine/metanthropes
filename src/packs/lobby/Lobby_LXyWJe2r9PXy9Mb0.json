@@ -155,7 +155,7 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.359",
+    "coreVersion": "14.370",
     "systemId": "metanthropes",
     "systemVersion": "0.13.2",
     "createdTime": 1749109945286,
@@ -235,8 +235,7 @@
         "alphaThreshold": 0.75
       },
       "fog": {
-        "src": null,
-        "tint": "#ffffff"
+        "src": null
       },
       "textures": {
         "anchorX": 0.5,
@@ -253,12 +252,23 @@
       },
       "sort": 0,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "metanthropes",
+        "systemVersion": "0.13.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!scenes.levels!LXyWJe2r9PXy9Mb0.defaultLevel0000"
     }
   ],
   "shiftX": 0,
   "shiftY": 0,
   "initialLevel": "defaultLevel0000",
-  "templates": [],
-  "_key": "!scenes!LXyWJe2r9PXy9Mb0"
+  "_key": "!scenes!LXyWJe2r9PXy9Mb0",
+  "templates": []
 }
