@@ -49,6 +49,7 @@ These are the latest changes for the Metanthropes™ System & Premium Modules fo
 - Fixed the text visibility in the Chat message, when drawing a result from a rolltable.
 - Fixed an issue with the packaging of Compendiums.
 - Fixed minor UI color elements.
+- Fixed an issued that prevented the Installation Guide from showing up after first World load, when you enable a Premium Module.
 - [Nether] Fixed the lighting for the Orichalcum Generator.
 - [Nether] Added the missing Nether portal at the map entrance.
 - [Nether] Fixed some invisible wall positions in Archaic Desert to fix the visibility range when climbing on top of some small hills.
